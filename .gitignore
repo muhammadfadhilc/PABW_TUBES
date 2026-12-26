@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+vendor/
+node_modules/
+dist/
+*.sqlite*
+*.log
+.dart_tool/
+build/
+local.properties
+.vercel/
+api/bootstrap/cache/*.php
+api/storage/framework/cache/data/*
+!**/.gitkeep
